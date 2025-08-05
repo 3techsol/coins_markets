@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/coins_markets/static/css/main.883ad025.css",
+    "main.js": "/coins_markets/static/js/main.c829084c.js",
+    "index.html": "/coins_markets/index.html",
+    "main.883ad025.css.map": "/coins_markets/static/css/main.883ad025.css.map",
+    "main.c829084c.js.map": "/coins_markets/static/js/main.c829084c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.883ad025.css",
+    "static/js/main.c829084c.js"
+  ]
+}
